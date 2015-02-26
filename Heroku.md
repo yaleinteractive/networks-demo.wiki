@@ -21,7 +21,7 @@ We need to connect your app in Cloud9 to your own new GitHub repo, rather than t
         git remote add origin git@github.com:martinbek/telephone-cms.git
         git push -u origin master
 
-    This connects your Cloud9 workspace to your new GitHub repo. The first line makes the class "origin" (which you originally cloned from) no longer the default repo for this workspace. The second line is from step 3; it’s your GitHub username and your GitHub repo name. The third line pushes your code so far to your newly-configured GitHub repo, and makes this the default way to push. (FYI, you don't actually have access to push to the class repo.)
+    <u>Be sure to customize the second line</u>. This connects your Cloud9 workspace to your new GitHub repo. The first line makes the class "origin" (which you originally cloned from) no longer the default repo for this workspace. The second line is from step 3; it’s your GitHub username and your GitHub repo name. The third line pushes your code so far to your newly-configured GitHub repo, and makes this the default way to push. (FYI, you don't actually have access to push to the class repo.)
 
 6. **Now any time you make changes in Cloud9 that you want to push to GitHub, type:**
 
