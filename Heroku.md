@@ -80,7 +80,7 @@ This makes it easier to view logs.
 
 ## Conclusion
 
-Your app is now permanently hosted on the internet. Heroku and GitHub are professional-level, best-of-breed services and you still haven’t paid for anything. Some limitations:
+Your app is now permanently hosted on the internet. Heroku and GitHub are professional-level, scalable, best-of-breed services and you still haven’t paid for anything. Some limitations:
 
 1. Eventually you’ll want a better domain name. You can purchase one and point it to your Heroku app (I’ll post separate instructions).
 2. With Heroku’s free “1 Dyno" plan, your server will go to sleep after a period of inactivity. But it will wake up automatically when a request comes in. There just might be a slight delay for that user. To improve this performance, you can upgrade by adding a second “Dyno” in Heroku (not free). (If you have vast traffic, you can also add more and more Dynos to essentially scale infinitely.)
