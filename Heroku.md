@@ -76,7 +76,7 @@ This makes it easier to view logs.
 3. Go to the GitHub tab and click Connect to GitHub. Authorize on the following screen.
 4. After you’ve authorized, enter your GitHub repo name into Heroku. You can press Search to choose interactively. Click Connect next to your GitHub repo name.
 5. **Any time you’re ready to deploy,** click “Deploy Branch” at the bottom of this screen (bottom of the Deploy tab for your app in Heroku). Watch the log. This pulls from GitHub, so always be sure you’ve committed and pushed your code changes to GitHub first (steps A6-A7).
-6. You can now visit your app by clicking the little go icon at the top of the screen, to the right of your app name (or just enter the URL into your browser).
+6. You can now visit and share your app by clicking the little box/arrow icon at the top of the screen, to the right of your app name (or just enter the URL into your browser).
 
 ## Conclusion
 
