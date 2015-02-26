@@ -1,7 +1,8 @@
 Follow these instructions to deploy your project to the internet, on a production server using Heroku. It's free but you do need to enter a credit card. The idea is:
 
-1. Push from Cloud9 to GitHub whenever you have new code you want to commit. (The idea is at this point you've already tested your new code in Cloud9 and it works.)
-2. Pull from GitHub to Heroku whenever you want to deploy to your production server.
+1. Test your code in Cloud9 and make sure it works.
+2. When you have working code you want to commit, push from Cloud9 to GitHub.
+3. Pull from GitHub to Heroku whenever you want to deploy to your production server.
 
 ## A. Push your app to your own GitHub repo
 
