@@ -5,7 +5,7 @@ Follow these instructions to deploy your project to the internet, on a productio
 
 ## A. Push your app to your own GitHub repo
 
-We need to connect your app in Cloud9 to your own new GitHub repo, rather than the class repo you cloned from.
+We need to connect your app in Cloud9 to your own new GitHub repo, rather than the class repo you cloned from. This is sometimes called "forking" the app.
 
 1. Go to [github.com](https://github.com) and make sure you’re logged in.
 2. Under the `+` at the top right, do Create New Repository. Give it a name for your app, such as “telephone-cms”. It could match your Cloud9 workspace name. Make sure it’s public, since private repos require a paid GitHub account.
