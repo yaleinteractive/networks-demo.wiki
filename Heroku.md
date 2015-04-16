@@ -25,7 +25,7 @@ We need to connect your app in Cloud9 to your own new GitHub repo, rather than t
 
 6. **Now any time you make changes in Cloud9 that you want to push to GitHub, type:**
 
-        git add -A
+        git add -A :/
         git commit -m “Description of my changes”
         git push
 
