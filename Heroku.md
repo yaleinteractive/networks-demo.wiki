@@ -54,20 +54,19 @@ In general an app in Heroku could correspond to a workspace in Cloud9. It's a pr
 ## D. Add MongoDB to your app in Heroku
 
 1. On the app’s page in your [Heroku](https://heroku.com) dashboard, go to the Resources tab.
-2. Click “Get more add ons...”
-3. Choose “MongoLab".
-4. Choose the free "Sandbox" plan. At the bottom, choose your app (the name you just selected) and click “Add Sandbox for Free”. You may need to click Login first.
-5. Go back to your app by clicking “Apps” at the top of the screen, and then clicking your app from the Heroku dashboard.
+2. Near Add-Ons, click "Edit".
+3. Enter “MongoLab".
+4. Choose the free "Sandbox" plan and click "Save".
 
 ## E. Add Papertrail to your app in Heroku
 
 This makes it easier to view logs.
 
 1. On the app’s page in your [Heroku](https://heroku.com) dashboard, go to the Resources tab.
-2. Click “Get more add ons...”
-3. Choose “Papertrail".
-4. Choose the free "Choklad" plan. At the bottom, choose your app (the name you just selected) and click “Add Choklad for Free”. You may need to click Login first.
-5. Go back to your app by clicking “Apps” at the top of the screen, and then clicking your app from the Heroku dashboard.
+1. On the app’s page in your [Heroku](https://heroku.com) dashboard, go to the Resources tab.
+2. Near Add-Ons, click "Edit".
+3. Enter “Papertrail".
+4. Choose the free "Choklad" plan and click "Save".
 
 ## F. In Heroku, deploy from GitHub
 
